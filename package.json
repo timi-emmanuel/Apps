@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build": "npx tailwindcss -i ./input.css -o ./src/output.css",
+    "build": "node init && npx tailwindcss -i ./input.css -o ./src/output.css",
     "watch": "npx tailwindcss -i ./input.css -o ./src/output.css --watch"
   },
   "keywords": [],
